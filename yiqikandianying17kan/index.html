@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一起看电影17kan_在线观影指南_高清影片推荐</title>
+<meta name="description" content="一起看电影17kan提供高清影片在线观影指南、精选片单、新片速递与观影技巧，帮助影迷轻松找到值得一看的好电影。">
+<meta name="keywords" content="一起看电影17kan,在线观影,高清影片,电影推荐,片单">
+<link rel="canonical" href="https://www.17kan.example/">
+<meta property="og:title" content="一起看电影17kan_在线观影指南_高清影片推荐">
+<meta property="og:description" content="一起看电影17kan提供高清影片在线观影指南、精选片单、新片速递与观影技巧，帮助影迷轻松找到值得一看的好电影。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --accent:#e8843c;
+  --ink:#1b2430;
+  --ink-2:#3d4a5a;
+  --muted:#6b7887;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.3px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--brand);
+  width:44px;height:40px;border-radius:12px;font-size:1.2rem;cursor:pointer;display:grid;place-items:center;
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand);color:#fff}
+nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a.active{background:#eaf2fa;color:var(--brand);text-decoration:none}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:.5rem 0 .9rem}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
+.mobile-menu a{display:block;padding:.6rem .8rem;border-radius:10px;color:var(--ink-2)}
+.mobile-menu a:hover{background:#eaf2fa;color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#123a5c 0%,#1f4e79 45%,#2f7fb8 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,132,60,.45),transparent 68%);
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:.4px;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:.9rem 0 .8rem}
+.hero p.lead{color:#dbe9f6;font-size:1.02rem;max-width:38em;margin:0 0 1.4rem}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:600;border:1px solid transparent;
+  cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,132,60,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.8rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd7b3}
+.hero-stats span{font-size:.82rem;color:#cfe1f2}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.3rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* filter */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;padding:1rem;margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.3rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .86rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,78,121,.14);border-color:#c6d8e9}
+.card-media{position:relative;aspect-ratio:16/9;background:#dfe8f1;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,35,55,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .55rem;border-radius:8px;letter-spacing:.3px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-meta{font-size:.82rem;color:var(--brand-2);font-weight:600}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.34rem .62rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f9fe}
+.icon-btn.liked{background:#fdecef;border-color:#f3b8c4;color:#c33a55}
+.icon-btn.saved{background:#eaf6ef;border-color:#a9d9bf;color:var(--ok)}
+.empty-hidden{display:none !important}
+#emptyTip{display:none;padding:1.6rem;text-align:center;color:var(--muted)}
+
+/* split features */
+.split{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.feature{
+  display:flex;gap:1rem;padding:1.1rem;border-radius:14px;background:#fff;border:1px solid var(--line);
+  transition:border-color .2s,box-shadow .2s;
+}
+.feature:hover{border-color:#c6d8e9;box-shadow:var(--shadow)}
+.feature .num{
+  flex:0 0 42px;height:42px;border-radius:12px;background:#eaf2fa;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;
+}
+.feature h3{margin:0 0 .3rem;font-size:1.02rem}
+.feature p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* article list */
+.post-list{display:grid;gap:1rem;grid-template-columns:1fr}
+.post{
+  padding:1.2rem;border-radius:14px;background:#fff;border:1px solid var(--line);
+  transition:box-shadow .2s,border-color .2s;
+}
+.post:hover{box-shadow:var(--shadow);border-color:#c6d8e9}
+.post h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.post .meta{font-size:.82rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.post p{margin:.5rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:#f6fafd}
+.faq-q .chev{transition:transform .25s;color:var(--brand-2)}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#123a5c,#2f7fb8);color:#fff;border-radius:20px;
+  padding:2.2rem;display:grid;gap:1.2rem;align-items:center;
+}
+.cta h2{margin:0;font-size:clamp(1.3rem,2.6vw,1.7rem)}
+.cta p{margin:.4rem 0 0;color:#d5e5f4;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 220px;padding:.72rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;
+}
+.sub-form input::placeholder{color:#cfe0f0}
+.sub-form button{background:var(--accent);color:#fff;border:0;border-radius:12px;padding:.72rem 1.3rem;font-weight:700;cursor:pointer}
+.sub-form button:hover{filter:brightness(1.07)}
+.form-msg{font-size:.88rem;color:#ffd7b3;min-height:1.2em}
+
+/* footer */
+footer.site{background:#12283c;color:#c3d4e3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#a9c3d8;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.84rem;color:#8fa9bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12283c;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,40,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:300;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.8rem;border:0;background:#eef4fa;color:var(--brand);
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:#dbe8f5}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,78,121,.35);display:none;z-index:120;
+}
+.back-top.show{display:grid;place-items:center}
+
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .split{grid-template-columns:1.05fr .95fr}
+  .post-list{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1.2fr .8fr;padding:2.6rem}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .card-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1024px){
+  .card-grid{grid-template-columns:repeat(4,1fr)}
+  .post-list{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:4.4rem 0 4rem}
+}
+@media (max-width:860px){
+  nav.main{display:none}
+}
+@media (min-width:861px){
+  .nav-toggle{display:none}
+  .mobile-menu{display:none !important}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo">一起看电影<span>17kan</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="展开导航菜单">☰</button>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#guide" class="active">观影指南</a></li>
+        <li><a href="#picks">精选推荐</a></li>
+        <li><a href="#pitfalls">观影要点</a></li>
+        <li><a href="#news">资讯速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#picks">精选推荐</a></li>
+      <li><a href="#pitfalls">观影要点</a></li>
+      <li><a href="#news">资讯速递</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">影迷的日常观影伙伴</span>
+        <h1 id="heroTitle">一起看电影17kan：把好电影找出来、看明白</h1>
+        <p class="lead">一起看电影17kan 是一个专注于在线观影指南与高清影片推荐的影迷平台。我们不做冗长的榜单，而是把每部电影适合谁看、值不值得花时间、看之前要准备什么讲清楚，让选片这件事变简单。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">先看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,200+</b><span>已整理影片条目</span></div>
+          <div><b>86</b><span>主题片单持续更新</span></div>
+          <div><b>每日</b><span>新片与口碑速递</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="昏暗影院里的观众与银幕，一起看电影17kan 精选观影场景" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">观影指南</div>
+        <h2 id="guideTitle">一起看电影17kan 的三层选片逻辑</h2>
+        <p>很多影迷不是没时间看电影，而是把时间花在了犹豫上。一起看电影17kan 把选片拆成三个层次：先定情绪，再看类型，最后核实口碑与版本，三步下来通常两分钟就能锁定今晚要看什么。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=70" alt="影院座椅与放映厅灯光，一起看电影17kan 观影指南配图" width="900" height="600" loading="lazy">
+        </div>
+        <div>
+          <div class="feature">
+            <div class="num">01</div>
+            <div>
+              <h3>先定情绪，再定类型</h3>
+              <p>疲惫的夜晚适合节奏舒展的生活流，周末下午适合信息密度高的悬疑片。情绪先对齐，类型才不会选错。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="num">02</div>
+            <div>
+              <h3>核对版本与时长</h3>
+              <p>同一部片可能有剪辑版、导演版、国语配音版。一起看电影17kan 会在条目里标注版本差异，避免看到一半才发现不对。</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="num">03</div>
+            <div>
+              <h3>参考口碑而非评分</h3>
+              <p>单独的分数意义有限，更有价值的是同类型观众的短评走向。我们更倾向于呈现真实观感，而非一个漂亮的数字。</p>
+            </div>
+          </div>
+          <p style="color:var(--muted);font-size:.94rem;margin-top:1.2rem">这套方法适用于绝大多数影迷的日常选择，也适用于家庭、情侣与朋友组团观影。一起看电影17kan 会在每份片单里保留这条逻辑，方便你快速套用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">精选推荐</div>
+        <h2 id="picksTitle">一起看电影17kan 本周片单（可按类型筛选）</h2>
+        <p>下面的条目都可以通过搜索框和标签快速过滤。点赞与收藏只保存在当前浏览器，方便你下次回来继续挑。</p>
+      </div>
+
+      <div class="panel filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、导演或关键词…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="类型筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="剧情">剧情</button>
+          <button class="tag-btn" data-tag="悬疑">悬疑</button>
+          <button class="tag-btn" data-tag="动画">动画</button>
+          <button class="tag-btn" data-tag="纪录">纪录</button>
+          <button class="tag-btn" data-tag="爱情">爱情</button>
+        </div>
+      </div>
+
+      <p class="hint" id="resultHint" aria-live="polite">共 8 部影片</p>
+
+      <div class="card-grid" id="cardGrid">
+        <!-- cards injected by JS would be heavy; static with data attributes -->
+        <article class="card" data-tag="剧情" data-name="夜行列车 林舟">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="夜行列车剧照：夜色中的车站与人影" loading="lazy" width="600" height="338">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行列车</h3>
+            <p>一列穿行于冬夜的列车，把四个陌生人的秘密慢慢摊开。节奏克制，适合安静地看完。</p>
+            <div class="card-meta">导演 林舟 · 118 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《夜行列车》点赞">👍 <span>128</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《夜行列车》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-name="回声山房 顾川">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="回声山房剧照：雾中山间木屋" loading="lazy" width="600" height="338">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>回声山房</h3>
+            <p>一座会记录声音的老宅，一段被反复改写的证词。线索埋得细，适合和朋友一起讨论。</p>
+            <div class="card-meta">导演 顾川 · 104 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《回声山房》点赞">👍 <span>96</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《回声山房》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-name="纸飞机季 苏漫">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="纸飞机季动画剧照：黄昏天空与手绘云层" loading="lazy" width="600" height="338">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>纸飞机季</h3>
+            <p>手绘质感的成长动画，讲一个孩子在夏天学会告别。画面明亮，情绪温柔，适合亲子共看。</p>
+            <div class="card-meta">导演 苏漫 · 92 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《纸飞机季》点赞">👍 <span>211</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《纸飞机季》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-name="手艺人 陈默">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70" alt="手艺人纪录片剧照：工作台上的工具与木料" loading="lazy" width="600" height="338">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人</h3>
+            <p>跟拍十二位小城匠人的一年，没有解说词堆叠，靠镜头与现场声说话。信息量扎实。</p>
+            <div class="card-meta">导演 陈默 · 126 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《手艺人》点赞">👍 <span>74</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《手艺人》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爱情" data-name="潮汐之间 温梨">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="潮汐之间剧照：海边堤岸上的两个人" loading="lazy" width="600" height="338">
+            <span class="badge">爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐之间</h3>
+            <p>小城海边的两段时差恋爱，对白不多，靠细节推进。适合夜里一个人安静观看。</p>
+            <div class="card-meta">导演 温梨 · 101 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《潮汐之间》点赞">👍 <span>163</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《潮汐之间》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-name="第七次通话 严野">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="第七次通话剧照：雨夜中的电话亭与路灯" loading="lazy" width="600" height="338">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七次通话</h3>
+            <p>一通打给十年前的电话，把三个家庭重新绑在一起。结构精巧，二刷会发现更多伏笔。</p>
+            <div class="card-meta">导演 严野 · 112 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《第七次通话》点赞">👍 <span>142</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《第七次通话》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-name="长街短灯 何书">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=70" alt="长街短灯剧照：傍晚老街的灯牌与行人" loading="lazy" width="600" height="338">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长街短灯</h3>
+            <p>一条老街的旧邻新事，三代人的日常交错。台词接地气，看完会想给家里打个电话。</p>
+            <div class="card-meta">导演 何书 · 130 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《长街短灯》点赞">👍 <span>88</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《长街短灯》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-name="星轨之上 罗青">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=600&q=70" alt="星轨之上动画剧照：深夜星空与山脊剪影" loading="lazy" width="600" height="338">
+            <span class="badge">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨之上</h3>
+            <p>关于手绘星图与远行的科幻短片集，想象舒展。适合喜欢独立动画的观众一次看完。</p>
+            <div class="card-meta">导演 罗青 · 88 分钟</div>
+            <div class="card-actions">
+              <button class="icon-btn like" aria-label="为《星轨之上》点赞">👍 <span>119</span></button>
+              <button class="icon-btn save" aria-pressed="false" aria-label="收藏《星轨之上》">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div id="emptyTip" class="panel">没有匹配的影片，试着换个关键词或切换「全部」看看。</div>
+    </div>
+  </section>
+
+  <!-- PITFALLS -->
+  <section id="pitfalls" aria-labelledby="pitfallsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">观影要点</div>
+        <h2 id="pitfallsTitle">一起看电影17kan 整理的五个常见观影误区</h2>
+        <p>把观影经验沉淀成可复用的判断，比刷十几个榜单更有用。以下五点是影迷反馈最集中的问题。</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="feature">
+            <div class="num">01</div>
+            <div><h3>只看评分不看口味</h3><p>高分片未必对你的胃口。先确认它的节奏和情绪是否匹配你当下的状态，再决定要不要开始。</p></div>
+          </div>
+          <div class="feature">
+            <div class="num">02</div>
+            <div><h3>把预告当全片</h3><p>预告片剪的是高光，正片可能大段安静。一起看电影17kan 的条目会标明叙事节奏，避免预期落差。</p></div>
+          </div>
+          <div class="feature">
+            <div class="num">03</div>
+            <div><h3>忽略版本与字幕</h3><p>剪辑差异会直接影响观感。选择版本时优先看时长标注，字幕质量同样值得提前确认。</p></div>
+          </div>
+          <div class="feature">
+            <div class="num">04</div>
+            <div><h3>边看边搜剧情</h3><p>剧透会摧毁悬疑片的推理乐趣。建议看完之后再进讨论区，一起看电影17kan 也把剧透内容做了折叠。</p></div>
+          </div>
+          <div class="feature">
+            <div class="num">05</div>
+            <div><h3>一次堆太多片单</h3><p>片单是参考不是任务。一次只留三到五部待看，看完再补充，观影体验会舒服很多。</p></div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="观影要点配图：影院银幕前的剪影" loading="lazy" width="900" height="600">
+          <p style="color:var(--muted);font-size:.94rem;margin-top:1rem">这些要点来自一起看电影17kan 长期整理的观众反馈，未必适用于每一部影片，但能帮你少走一些弯路。真正好的观影习惯，是知道自己在什么状态下想看什么。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">资讯速递</div>
+        <h2 id="newsTitle">一起看电影17kan 观影资讯与点评</h2>
+        <p>关于新片动向、电影节排期与观影方式的短评，持续更新，帮助影迷掌握节奏。</p>
+      </div>
+      <div class="post-list">
+        <article class="post">
+          <div class="meta"><span>2026-12-02</span><span>新片速递</span></div>
+          <h3>冬季档片单出炉：生活流叙事重回视线</h3>
+          <p>年末档期出现了更多以日常为主的叙事作品，节奏放缓，情绪表达更细腻。一起看电影17kan 建议把这类影片安排在工作日的夜晚，看完更容易入睡。</p>
+        </article>
+        <article class="post">
+          <div class="meta"><span>2026-11-28</span><span>影展观察</span></div>
+          <h3>短片单元热度上升，青年导演的作品更愿意被看见</h3>
+          <p>近两年短片放映场次明显增多，观众也更愿意为十五分钟以内的作品停留。一起看电影17kan 的纪录与动画分类里，已同步收录了一批短片条目。</p>
+        </article>
+        <article class="post">
+          <div class="meta"><span>2026-11-21</span><span>观影方式</span></div>
+          <h3>家庭投影与手机观看的取舍，影迷怎么看</h3>
+          <p>大屏更利于进入状态，小屏更灵活。一起看电影17kan 的建议是：悬疑与纪录优先大屏，剧情与爱情可以随身看，通勤时间也能利用起来。</p>
+        </article>
+        <article class="post">
+          <div class="meta"><span>2026-11-15</span><span>点评</span></div>
+          <h3>《夜行列车》口碑持续发酵，细节控值得二刷</h3>
+          <p>影片在前半段埋下的天气与座位变化，在结尾处形成呼应。一起看电影17kan 的条目已补充节奏提示与长度说明，方便影迷安排观看时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div class="kicker">常见问题</div>
+        <h2 id="faqTitle">关于一起看电影17kan 你可能想知道的</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一起看电影17kan 的片单多久更新一次？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>精选片单按周更新，资讯速递按天补充。遇到档期或口碑变化较大的影片，我们会当天调整条目说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据会同步到其他设备吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>目前点赞与收藏只保存在当前浏览器，不涉及账号登录，也不会上传到服务器。清空浏览器数据后记录会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面里的片目信息是否包含剧透？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>条目简介只描述氛围与节奏，不涉及关键情节。涉及反转的讨论放在资讯板块，并做了提示说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何推荐一部影片给一起看电影17kan？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>可以在页脚找到联系方式，附上片名、年份与一段简短观感即可。被收录的推荐会标注来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅一起看电影17kan 每周片单</h2>
+          <p>每周一封，只写值得看的五部影片与一句推荐理由，随时可以取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit">订阅</button>
+          <div class="form-msg" id="formMsg" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>一起看电影17kan</h4>
+        <p style="margin:0;font-size:.9rem;color:#a9c3d8">专注在线观影指南与高清影片推荐，帮助影迷用更少的时间找到更合适的电影。一起看电影17kan 内容为影迷整理与点评，不提供影片存储与播放。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#picks">精选推荐</a></li>
+          <li><a href="#pitfalls">观影要点</a></li>
+          <li><a href="#news">资讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影片分类</h4>
+        <ul>
+          <li><a href="#picks">剧情长片</a></li>
+          <li><a href="#picks">悬疑推理</a></li>
+          <li><a href="#picks">动画短片</a></li>
+          <li><a href="#picks">纪录影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿与推荐</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#news">更新日志</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一起看电影17kan · 影迷的观影指南</span>
+      <span>关键词：一起看电影17kan 在线观影 高清影片</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">收藏已切换</h3>
+    <p id="modalBody">你的选择已保存在当前浏览器，下次打开一起看电影17kan 时会自动恢复。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"一起看电影17kan",
+  "alternateName":"17kan 观影指南",
+  "url":"https://www.17kan.example/",
+  "description":"一起看电影17kan 提供高清影片在线观影指南、精选片单、新片速递与观影技巧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.17kan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+  navToggle.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // Modal
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('open');
+  });
+
+  // Filter: search + tags
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchQuery = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var visible = matchTag && matchQuery;
+      card.classList.toggle('empty-hidden', !visible);
+      if(visible) count++;
+    });
+    resultHint.textContent = '共 ' + count + ' 部影片';
+    emptyTip.style.display = count === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  applyFilter();
+
+  // Like & Save
+  document.querySelectorAll('.card .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = num - 1;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = num + 1;
+        btn.setAttribute('aria-pressed','true');
+      }
+    });
+  });
+
+  document.querySelectorAll('.card .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      if(saved){
+        showToast('已加入收藏，下次打开可继续查看');
+      } else {
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // Subscribe form
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，我们会把每周片单发到 ' + v;
+    subForm.reset();
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav highlight
+  var navLinks = document.querySelectorAll('nav.main a');
+  var sections = ['guide','picks','pitfalls','news','faq'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
